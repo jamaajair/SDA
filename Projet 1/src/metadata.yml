@@ -1,0 +1,14 @@
+---
+:id: 120854157
+:submitters:
+- :name: Dario Rinallo
+  :email: dario.rinallo@student.uliege.be
+- :name: Jamaa Jair
+  :email: jamaa.jair@student.uliege.be
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2022-04-09 20:27:13.508599000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2022-04-09 13:27:13.508599000 Z
+:status: processed
+:score: 78.5
